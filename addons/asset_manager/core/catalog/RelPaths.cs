@@ -1,6 +1,6 @@
 namespace AssetManager.Core;
 
-/// Workspace-relative paths are "<type>/<folders...>/<file>".
+/// Workspace-relative paths are "&lt;type&gt;/&lt;folders...&gt;/&lt;file&gt;".
 internal static class RelPaths
 {
 	public static string Bucket(string relPath)

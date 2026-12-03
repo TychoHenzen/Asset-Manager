@@ -3,7 +3,7 @@ using System.IO;
 
 namespace AssetManager.Core;
 
-/// Persists a catalog under <workspace>/.assetmanager/. A workspace can be
+/// Persists a catalog under &lt;workspace&gt;/.assetmanager/. A workspace can be
 /// opened from several machines, so each file carries a generation: a higher
 /// number on disk than the one loaded means someone else wrote it since.
 /// Every method does file I/O and belongs on a background thread.
