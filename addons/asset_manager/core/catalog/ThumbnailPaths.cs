@@ -3,7 +3,7 @@ using System.Collections.Generic;
 namespace AssetManager.Core;
 
 /// Where a thumbnail is cached:
-/// <workspace>/.assetmanager/thumbnails/<type folder>/<first 2 of key>/<key>.webp.
+/// &lt;workspace&gt;/.assetmanager/thumbnails/&lt;type folder&gt;/&lt;first 2 of key&gt;/&lt;key&gt;.webp.
 /// Grouped by type, then sharded, because a flat folder of 100k files is slow
 /// to list, worst of all on a NAS.
 public static class ThumbnailPaths
